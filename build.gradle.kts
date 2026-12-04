@@ -1,5 +1,6 @@
 plugins {
     kotlin("jvm") version "1.6.10"
+    application
 }
 
 group = "com.web"
@@ -7,6 +8,10 @@ version = "1.0-SNAPSHOT"
 
 repositories {
     mavenCentral()
+}
+
+application {
+    mainClass.set("com.web.server.Application")
 }
 
 dependencies {
